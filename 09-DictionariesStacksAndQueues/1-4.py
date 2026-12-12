@@ -7,9 +7,10 @@ person = {
    "phone":{"landline":"123444321","mobile":"777888999"}
 }
 person["married"] = False
-person['surname'] = "nowak"
-person['gender'] = "male"
+person['surname'] = "Nowak"
+person['gender'] = "Male"
 person["hobby"].append("ski")
+person['phone']['work'] = "313131444"
 print(person["name"])
 print(person["hobby"][0], person["hobby"][1])
 for key,value in person.items():
