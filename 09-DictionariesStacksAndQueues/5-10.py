@@ -1,6 +1,6 @@
 import json
 # Read the contents of the json file
-with open('voting,json', 'r') as file:
+with open('voting.json', 'r') as file:
     votes = json.load(file)
 
 # Vote for a person
